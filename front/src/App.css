@@ -1,0 +1,142 @@
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+header {
+  text-align: left;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #2e2e3a;
+}
+
+header h1 {
+  margin-bottom: 0.4rem;
+  font-size: 1.8rem;
+}
+
+.card {
+  background: #1b1b1f;
+  border: 1px solid #2c2c35;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  text-align: left;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+button,
+textarea {
+  border-radius: 8px;
+  border: 1px solid #2f2f3a;
+  padding: 0.6rem 0.8rem;
+  font-size: 1rem;
+  background: #121216;
+  color: #f3f3f3;
+}
+
+button {
+  cursor: pointer;
+  background: #646cff;
+  color: white;
+  border: none;
+  transition: filter 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+.token-panel {
+  margin-top: 1rem;
+  text-align: left;
+  word-break: break-all;
+}
+
+.token span {
+  font-family: ui-monospace, SFMono-Regular, SFMono, Menlo, Consolas, 'Liberation Mono',
+    monospace;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.inline-inputs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.form-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.form-split form {
+  border: 1px dashed #2f2f3a;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.status {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+
+.status.success {
+  border-color: #2a5a2a;
+  background: #112811;
+  color: #60f060;
+}
+
+.status.error {
+  border-color: #5a2a2a;
+  background: #2b0f0f;
+  color: #ff7b7b;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.results pre {
+  background: #111114;
+  padding: 1rem;
+  border-radius: 10px;
+  max-height: 300px;
+  overflow: auto;
+}
